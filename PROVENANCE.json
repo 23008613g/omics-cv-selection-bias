@@ -1,0 +1,31 @@
+{
+  "release_author": "Cheng Zhang",
+  "copyright_holders": [
+    "Cheng Zhang"
+  ],
+  "copyright_confirmation": "Cheng Zhang confirmed sole authorship and copyright on 25 October 2026.",
+  "email": "zttzc@hku.hk",
+  "competing_interests": "None declared",
+  "human_verification": [
+    "code reviewed",
+    "result numbers checked against records",
+    "references verified",
+    "literature-audit scores verified",
+    "258 inclusion decisions reviewed by the author"
+  ],
+  "exclusions": [
+    "manuscript prose and document builders",
+    "submission correspondence",
+    "historical Git objects and manuscript archives",
+    "raw matrices",
+    "main manuscript and supplementary document text",
+    "obsolete submission-specific summaries",
+    "per-dataset benchmark checkpoints (available from the author on request)"
+  ],
+  "source_records_preserved": true,
+  "repository_url": "https://github.com/23008613g/omics-cv-selection-bias",
+  "release_tag": "v1.0.0",
+  "release_url": "https://github.com/23008613g/omics-cv-selection-bias/releases/tag/v1.0.0",
+  "archive_doi": "10.5281/zenodo.24546019",
+  "release_scope": "Code and derived records supporting the manuscript: Selecting omics features before cross-validation makes noise look like signal: evidence from over 1,000 public datasets."
+}
