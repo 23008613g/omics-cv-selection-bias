@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the archived release of this software and its derived records."
+type: software
+title: "Omics CV selection bias: code and derived records"
+version: "1.1.0"
+doi: 10.5281/zenodo.24546019
+repository-code: "https://github.com/23008613g/omics-cv-selection-bias"
+url: "https://doi.org/10.5281/zenodo.24546019"
+authors:
+  - family-names: Zhang
+    given-names: Cheng
+    email: zttzc@hku.hk
+    affiliation: "School of Chinese Medicine, Li Ka Shing Faculty of Medicine, The University of Hong Kong"
+license:
+  - BSD-3-Clause
+  - CC-BY-4.0

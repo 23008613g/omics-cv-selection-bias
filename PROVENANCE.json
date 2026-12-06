@@ -1,0 +1,25 @@
+{
+  "release_author": "Cheng Zhang",
+  "copyright_holders": [
+    "Cheng Zhang"
+  ],
+  "copyright_confirmation": "Cheng Zhang confirmed sole authorship and copyright on 25 October 2026.",
+  "email": "zttzc@hku.hk",
+  "competing_interests": "None declared",
+  "human_verification": [
+    "code reviewed",
+    "result numbers checked against records",
+    "258 inclusion decisions reviewed by the author"
+  ],
+  "exclusions": [
+    "historical Git objects and archives",
+    "raw matrices",
+    "per-dataset benchmark checkpoints (available from the author on request)"
+  ],
+  "source_records_preserved": true,
+  "repository_url": "https://github.com/23008613g/omics-cv-selection-bias",
+  "release_tag": "v1.1.0",
+  "release_url": "https://github.com/23008613g/omics-cv-selection-bias/tree/v1.1.0",
+  "archive_doi": "10.5281/zenodo.24546019",
+  "release_scope": "Code and derived records of paired cross-validation audits for supervised feature selection and projection in 1,086 public omics datasets."
+}
